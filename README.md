@@ -38,14 +38,6 @@ I'm currently pursuing my B.Tech in Artificial Intelligence & Machine Learning a
 
 ---
 
-## 🧩 My Approach
-
-- 🎯 Understand the real problem first  
-- 📊 Explore and validate data thoroughly  
-- ⚡ Build simple solutions, then optimize  
-- 🔁 Improve continuously using feedback  
-
----
 
 ## 🏆 Achievements
 
